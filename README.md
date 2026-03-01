@@ -28,7 +28,7 @@ Named academic models implemented as self-contained interactive utilities. No bu
 
 | Model | Paper | Concept |
 |-------|-------|---------|
-| [Avellaneda-Stoikov](https://github.com/tcballard/rates-theory-models/blob/main/01_avellaneda_stoikov.html) | 2008 | Optimal market making — reservation price & spread under inventory risk |
+| [Avellaneda-Stoikov](https://github.com/tcballard/rates-theory-models/blob/main/avellaneda-stoikov.html) | 2008 | Optimal market making — reservation price & spread under inventory risk |
 | Glosten-Milgrom | 1985 | Adverse selection — why informed flow widens spreads |
 | Kyle's Lambda | 1985 | Price impact — cost of trading against an informed insider |
 | Almgren-Chriss | 2000 | Optimal execution — the speed/impact tradeoff efficient frontier |
